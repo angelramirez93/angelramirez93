@@ -1,18 +1,40 @@
-# Hi, I'm Angel Ramirez 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Angel Ramirez, Senior Full-Stack Developer. Animated pixel art field with a dog, a ghost, a cow and a running squirrel.">
+</picture>
 
-**Senior Full-Stack Developer** in Mérida, Mexico. For 7+ years I've been building web platforms, REST APIs and mobile apps, from the first design to production.
+For 7+ years I've been building web platforms, REST APIs and mobile apps, from the first design to production. I'm based in Mérida, Mexico.
 
 I currently work at Grupo Orve, building business applications with Ruby on Rails and Vue.js and automating workflows with n8n and MCP. I also design, build and run my own products.
 
-## Products I've built
+## Meet the products
 
-| Product | What it does | Built with |
-| --- | --- | --- |
-| **[Mascotapp](https://mascotapp.com.mx/)** · [Google Play](https://play.google.com/store/apps/details?id=com.mascotapp.mascotapp) | Pet care on web and Android: vaccination reminders, clinical history, expenses and QR tags for lost pets | Laravel, React, Flutter |
-| **[SecretoAnonimo](https://secretoanonimo.com/)** · [Google Play](https://play.google.com/store/apps/details?id=com.secretoanonimo.app) | Anonymous confessions community on web and Android, with real-time notifications | Laravel, Vue.js, Flutter |
-| **[Vaquitas](https://vaquitas.com.mx/)** (co-owner) | Offline-first ranch and livestock management for Mexican ranches | Laravel, Vue.js, Tailwind CSS |
-
-The code for these products is private. I'm happy to talk through the architecture and decisions behind them.
+<table>
+  <tr>
+    <td width="96"><a href="https://mascotapp.com.mx/"><img src="assets/mascotapp-logo.png" width="96" alt="Mascotapp logo"></a></td>
+    <td>
+      <strong><a href="https://mascotapp.com.mx/">Mascotapp</a></strong> · <a href="https://play.google.com/store/apps/details?id=com.mascotapp.mascotapp">Google Play</a><br>
+      Pet care on web and Android: vaccination reminders, clinical history, expenses and QR tags for lost pets.<br>
+      <sub>Laravel · React · Flutter</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="96"><a href="https://secretoanonimo.com/"><img src="assets/secretoanonimo-logo.png" width="96" alt="SecretoAnonimo logo"></a></td>
+    <td>
+      <strong><a href="https://secretoanonimo.com/">SecretoAnonimo</a></strong> · <a href="https://play.google.com/store/apps/details?id=com.secretoanonimo.app">Google Play</a><br>
+      Anonymous confessions community on web and Android, with real-time notifications.<br>
+      <sub>Laravel · Vue.js · Flutter</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="96"><a href="https://vaquitas.com.mx/"><img src="assets/vaquitas.svg" width="96" alt="Pixel art cow grazing"></a></td>
+    <td>
+      <strong><a href="https://vaquitas.com.mx/">Vaquitas</a></strong> · co-owner<br>
+      Offline-first ranch and livestock management for Mexican ranches.<br>
+      <sub>Laravel · Vue.js · Tailwind CSS</sub>
+    </td>
+  </tr>
+</table>
 
 ## What I work with
 
